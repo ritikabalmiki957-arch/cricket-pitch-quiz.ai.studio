@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Pitch Quiz",
+  "description": "A 10-question timed multiple-choice cricket quiz game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
